@@ -29,7 +29,7 @@ running against the four TSVs in `data/`. Nothing is hard-coded.
 └── .github/workflows/publish.yml
 ```
 
-## Publish to GitHub Pages
+## Published to GitHub Pages
 
 1. Create a new **empty** GitHub repository and push this tree to the `main`
    branch.
@@ -44,7 +44,7 @@ running against the four TSVs in `data/`. Nothing is hard-coded.
 No `gh-pages` branch and no committed HTML are needed — the Actions build
 produces and deploys the site artifact directly.
 
-## Build locally
+## To build locally
 
 Requires [Quarto](https://quarto.org/docs/get-started/) and Python 3.11+.
 
