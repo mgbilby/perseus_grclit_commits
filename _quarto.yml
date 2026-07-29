@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: _site
+  # Run code cells from the project root so that `data/...` paths resolve
+  # identically in local renders and in CI.
+  execute-dir: project
+  # Only these documents become pages. perseus-PR-template.md stays a plain
+  # repository artifact (it is pulled into template.qmd via an include).
+  render:
+    - index.qmd
+    - template.qmd
+
+website:
+  title: "Perseus canonical-greekLit — Contributor Analysis"
+  description: >-
+    A tiered analysis of the PerseusDL/canonical-greekLit commit record,
+    2013–2026, with a focus on short-term staff, interns, and outside
+    contributors.
+  reader-mode: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: "Report"
+      - href: template.qmd
+        text: "PR template"
+    right:
+      - icon: github
+        href: https://github.com/PerseusDL/canonical-greekLit
+        aria-label: "PerseusDL/canonical-greekLit (data source) on GitHub"
+  page-footer:
+    center: "Source, data, and reproduction steps are in the repository. Built with Quarto."
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 3
+    toc-location: left
+    toc-title: "Contents"
+    toc-expand: true
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    code-overflow: wrap
+    df-print: kable
+    fig-responsive: true

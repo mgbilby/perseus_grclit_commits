@@ -1,0 +1,4 @@
+# Packages needed to *execute* the report's code cells during `quarto render`.
+# The analysis uses only the Python standard library; Jupyter supplies the
+# kernel that Quarto runs the cells in.
+jupyter

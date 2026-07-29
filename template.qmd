@@ -1,0 +1,13 @@
+---
+title: "PR template"
+toc: true
+toc-depth: 2
+number-sections: false
+---
+
+> This page renders `perseus-PR-template.md` from the repository root. 
+> That markdown file is the authoritative, copy-and-commit artifact. 
+> This is its web-readable form. 
+> The evidence behind every checklist item is in the [report](index.qmd).
+
+{{< include perseus-PR-template.md >}}
